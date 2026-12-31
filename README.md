@@ -16,4 +16,4 @@ For an isotropic log-concave random vector, the differential entropy of the scor
 
 ---
 
-All READMEs in this repository were generated entirely by AI. The papers themselves involved varying degrees of AI assistance.
+All READMEs in this repository were generated entirely by AI.
